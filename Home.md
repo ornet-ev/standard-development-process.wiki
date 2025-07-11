@@ -5,7 +5,8 @@ powered standards development process.
 
 You will learn:
 
-- to [author IEEE standard contents in Asciidoc](Asciidoc%20Building%20Blocks),
-- how to leverage Git and Github to enable traceability and deduct changelogs,
+- [authoring IEEE standard contents in Asciidoc](Asciidoc%20Building%20Blocks),
+- leveraging Git and Github to enable traceability and deduct changelogs,
+- [converting Asciidoc to an IEEE standard-styled Word document](Asciidoc%20Converter),
 - converting XML Schemas to Asciidoc, and
-- performing IEEE comment resolution by using the Github ticket system
+performing IEEE comment resolution by using the Github ticket system
