@@ -1,7 +1,7 @@
 ## Introduction
 
 The Asciidoc IEEE Word backend used to create IEEE standards supports a subset
-of Asciidoc markup. This page introduces the main building blocks to setup and
+of Asciidoc markup. This page introduces the main building blocks to set up and
 author an IEEE standard.
 
 ### The Word template
@@ -25,7 +25,7 @@ and _cross-references_.
 
 ### Use this project as a template
 
-To start a new project, it is best to use the _Use this template_ checkout at
+To start a new project, it is best to use the _Use this template_ option at
 https://github.com/ornet-ev/standard-development-process:
 
 ![Template View](images/template_view.png)
@@ -47,7 +47,7 @@ instruction:
 
 This models the title based on various IEEE SA meta information. The meta
 information is specified as part of the global document attributes definition
-seen in [Metadata section](#metadata) below.
+seen in the [Metadata section](#metadata) below.
 
 ### Metadata
 
@@ -97,21 +97,21 @@ Further attributes are specific to the IEEE Word backend:
 <summary>Description of attributes</summary>
 
 1. Choose from `Amendment`, `Corrigenda` or leave empty if this document is a
-baseline / revision
-2. Amendment/corrigenda number as specified in PAR
-3. Designation such as `11073-10207`
-4. Draft number such as `1`
-5. Set to `Trial-Use` if a trial standard, or leave empty
-6. Choose from `Standard`, `Recommended Practice` or `Guide`
-7. Project title as specified in PAR
-8. Committee as specified in PAR
-9. Society as specified in PAR
-10. Draft date in the form of `YYYY-MM`
-11. Working group name as specified in PAR
-12. Chair name as specified in PAR
+baseline / revision.
+2. Amendment/corrigenda number as specified in PAR.
+3. Designation such as `11073-10207`.
+4. Draft number such as `1`.
+5. Set to `Trial-Use` if a trial standard, or leave empty.
+6. Choose from `Standard`, `Recommended Practice` or `Guide`.
+7. Project title as specified in PAR.
+8. Committee as specified in PAR.
+9. Society as specified in PAR.
+10. Draft date in the form of `YYYY-MM`.
+11. Working group name as specified in PAR.
+12. Chair name as specified in PAR.
 13. Vice chair's name as specified in PAR - or, as in case of the SDC subgroup,
-the subgroup chair's name
-14. The list of keywords, separated by commas
+the subgroup chair's name.
+14. The list of keywords, separated by commas.
 
 </details>
 
@@ -140,9 +140,9 @@ It is also recommended to know the following markup:
 
 > [!CAUTION]
 > There are plenty of other block types and markup available from the Asciidoc
-> spec that may not be supported at the time being. To make sure the IEEE Word
-> backend correctly renders the output, make sure to stick to the building
-> blocks described in this section.
+> spec that may not be supported at this time. To ensure the IEEE Word
+> backend correctly renders the output, please stick to the building blocks
+> described in this section.
 
 ### Paragraphs
 
@@ -152,13 +152,13 @@ line breaks and paragraph alignment.
 ### Sections
 
 The IEEE Word backend renders sections up to 5 levels and supports setting
-section identifiers and reftext attributes. The numbering of sections needs to
+section identifiers and _reftext_ attributes. The numbering of sections needs to
 be triggered manually by Word in the course of a [post-processing step](#document-post-processing).
 
 ### Unordered lists
 
-In IEEE-styled Word documents, there is support for level 1 unordered lists 
-only.
+Word documents styled according to IEEE guidelines support for level 1
+unordered lists only.
 
 ### Ordered lists
 
@@ -174,7 +174,7 @@ The IEEE Word backend supports Asciidoc's image inclusion.
 
 ### Tables
 
-The IEEE Word backend supports Asciidoc tables including row span, colum span,
+The IEEE Word backend supports Asciidoc tables including row span, column span,
 relative width alignment using the `cols` attribute and table orientation.
 
 There is limited support for cells other than those marked with an "a". Whenever
@@ -232,12 +232,12 @@ A <<PROVIDER>> SHALL lorem ipsum dolor sit amet.
 
 [NOTE#r255_NOTE1]
 ====
-Here is the first note of <<r255>>.
+This is the first note associated with <<r255>>.
 ====
 
 [NOTE#r255_NOTE2]
 ====
-Here is the second note of <<r255>>.
+This is the first note associated with <<r255>>.
 ====
 
 ****
@@ -256,13 +256,13 @@ requirement text needs to contain a case-sensitive `SHALL`, `SHOULD` or
 - `category`: `technical`, `process` or `documentation`; depending on the 
 category marker, the prefix number is prefixed with `T`, `P` or `D`
 respectively.
-- `ics_assignments`: comma-separated list of [ICS assignments](#ics-assignments)
+- `ics_assignments`: comma-separated list of [ICS assignments](#ics-assignments).
 
 </details>
 
 > [!CAUTION]
-> Title: the title shall be equal to the block's id, the title `R` being in 
-> uppercase and the id `r` in lowercase.
+> Title: the block title must match its ID. 'R' is uppercase, 'r' in the ID is
+> lowercase.
 
 > [!NOTE]
 > Note that the requirement makes use of a reference to a term.
@@ -325,7 +325,7 @@ The IEEE Word backend supports the following text formatting rules:
 - `*` (bold)
 - `**` (bold alternative)
 - `_` (italic)
-- `__` (italic alternativ)
+- `__` (italic alternative)
 - `^` (superscript)
 - `~` (subscript)
 

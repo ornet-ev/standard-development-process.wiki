@@ -62,7 +62,9 @@ For Windows users, there is a batch file that can be used to perform the same
 operation. It may need path adaptions as the json file will likely be named
 differently on a custom project.
 
-### Build remotely in the Continuous Integration of Github
+### Build remotely in the Continuous Integration of GitHub
 
-Each push to the Github servers automatically triggers a build of the
-document, accessible for download for 90 days.
+Each push to the GitHub servers automatically triggers a build of the
+document, accessible for download for 90 days. Look at the _Actions_ tab to
+download the generated artifact. Each successfully built [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+contains a link to the generated artifacts.
