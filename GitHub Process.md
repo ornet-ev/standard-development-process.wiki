@@ -1,19 +1,19 @@
 ## Developing standards with Git and GitHub
 
 This section requires foundational knowledge of Git and GitHub. If you do not
-know how Git and GitHub works, you can find educational resources at the
+know how Git and GitHub work, you can find educational resources at the
 following links:
 
 - [Git and GitHub in a Nutshell: Definitive tutorial for beginners](https://www.educative.io/blog/git-github-tutorial-beginners)
 - [GitHub Docs](https://docs.github.com/en)
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
-Code editors such as Intelli Sense products or VS Code integrate well with Git
+Code editors such as IntelliSense products or VS Code integrate well with Git
 and support you in staging, committing, pushing and pulling.
 
 ### Authoring process
 
-A good practice for the authoring is laid out in the following process. It is not necessary to be worried, the process is leaner than it looks at first glance:
+A good practice for authoring is laid out in the following process. It is not necessary to worry - the process is leaner than it looks at first glance:
 
 ```mermaid
 ---
