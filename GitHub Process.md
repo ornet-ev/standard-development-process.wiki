@@ -35,11 +35,13 @@ stateDiagram-v2
         AssignIssue: Assign issue (3)
         CreateBranch: Create branch (4)
         Commit: Commit (5)
+        Edit
 
         [*] --> AssignIssue
         AssignIssue --> CreateBranch
         CreateBranch --> Commit
-        Commit --> Commit: Not ready for publication
+        Commit --> Edit: Not ready for publication
+        Edit --> Commit
         Commit --> [*]: Ready for publication
     }
 
@@ -51,7 +53,7 @@ stateDiagram-v2
         DraftPr: Set Draft (10)
         Commit2: Commit & Push (11)
         AddReviewers: Add reviewers (8)
-        
+        Edit2: Edit
         
         [*] --> CreatePullRequest
         
@@ -59,8 +61,9 @@ stateDiagram-v2
         CreatePullRequest --> fork_state
         fork_state --> PushLatest
         PushLatest --> DraftPr: Not ready for review
+        Commit2 --> Edit2: Not ready for review
         DraftPr --> Commit2
-        Commit2 --> Commit2: Not ready for review
+        Edit2 --> Commit2
         fork_state --> AddReviewers
 
         state join_state <<join>>
