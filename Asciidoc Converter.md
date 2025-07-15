@@ -52,16 +52,16 @@ looks like the following:
 
 In order to build the document on your local machine, you can run the Gradle
 script from a command line window. Navigate to the build script folder and
-perform the following command (making sure the Gradle file is executable):
+execute the following command (ensuring the Gradle file is executable):
 
 ```bash
 ./gradlew run --args="--asciidoc --config-file ../specification/good_practice.json"
 ```
 
-For Windows users, there is a batch file (`run_asciidoc_converter.bat`) that can
-be used to perform the same operation without opening a command line window. It
-may need path adaptions as the JSON file will likely be named differently on a
-custom project.
+For Windows users, there is a batch file (`run_asciidoc_converter.bat`), which
+performs the same operation without requiring a command line window. It may need
+path adaptions as the JSON file will likely be named differently on a custom
+project.
 
 ### Build remotely in the Continuous Integration of GitHub
 
