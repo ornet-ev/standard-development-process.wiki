@@ -66,5 +66,6 @@ differently on a custom project.
 
 Each push to the GitHub servers automatically triggers a build of the
 document, accessible for download for 90 days. Look at the _Actions_ tab to
-download the generated artifact. Each successfully built [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+download the generated artifact. Each successfully built branch of a
+[pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 contains a link to the generated artifacts.
