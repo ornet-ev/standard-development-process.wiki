@@ -5,7 +5,7 @@
 The build logic is based on a Gradle script, which can be executed
 on any Windows or Unix-like operating system.
 
-In the example project, the main Asciidoc file is name
+In the example project, the main Asciidoc file is named
 `good_practice.adoc`. In the same directory, there is a file named
 `good_practice.json`, which contains the build configuration. It
 looks like the following:
