@@ -8,8 +8,8 @@ following links:
 - [GitHub Docs](https://docs.github.com/en)
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
-Code editors such as IntelliSense products or VS Code integrate well with Git
-and support you in staging, committing, pushing and pulling.
+Code editors such as IntelliSense-based products or VS Code integrate well with Git
+and support you in staging, committing, pushing, and pulling.
 
 ### Authoring process
 
@@ -129,7 +129,7 @@ right side:
 
 ##### 2.2 Create branch
 
-Before you can commit contents to git, a Git branch is required. GitHub can
+Before you can commit contents to Git, a Git branch is required. GitHub can
 automatically connect a branch name to an issue by using the _Create a branch_
 link on the issue page:
 
@@ -139,7 +139,7 @@ This opens a new dialog:
 
 ![Create a branch dialog](images/create_a_branch_dialog.png)
 
-Typically, fields and checkboxes can be left as there are. Once you click
+Typically, the fields and checkboxes can be left as they are. Once you click
 _Create branch_, GitHub will provide you with command line instructions to
 checkout the branch locally:
 
@@ -155,7 +155,7 @@ found [here](Asciidoc%20Building%20Blocks).
 ##### 2.4 Commit
 
 Every once in a while, (intermediate) states of your work should be committed to
-Git. Git requires you to pass a commit messages for which there are plenty of
+Git. Git requires you to pass commit messages for which there are plenty of
 philosophies around as to what those messages should look like.
 
 The [Conventional Commits Initiative](https://www.conventionalcommits.org/en/v1.0.0/)
@@ -183,8 +183,9 @@ a link between the edit and the issue
 Once you feel like your work has reached a significant state or want to continue
 with your work at a later time and perhaps on a different machine, you can
 publish your commits to GitHub. You may either push without doing anything
-further or push and create a pull request. This states describes the latter
-option.
+further or push and create a pull request.
+
+This step describes the latter option.
 
 #### 3.1 Create pull request
 
@@ -228,7 +229,7 @@ your changes.
 #### 4 Review
 
 Once you add at least one reviewer and your pull request is not in draft state
-anymore, the reviewer(s) are implicitly inquired to review your changes and
+anymore, the reviewer(s) are implicitly requested to review your changes and
 submit a review result:
 
 ![Review dialog](images/review_dialog.png)
@@ -256,25 +257,26 @@ Your changes are ok and the pull request is ready to be merged.
 ##### 4.3 Comments received
 
 There are comments that should be discussed or worked on. If configured
-respectively, you cannot merge until the comments are resolved or there is at
+accordingly, you cannot merge until the comments are resolved or there is at
 least one approval by any reviewer.
 
 ##### 4.4 Changes requested
 
-There are comments that must be resolved. If configured respectively, you cannot
-merge until the comments are resolved.
+There are comments that must be resolved. If configured accordingly, you
+cannot merge until the comments are resolved.
 
 ##### 4.5 Resolve
 
 Resolving comments is the process of discussing the comment online or in a peer
-review, followed by incorporating the changes into the pull request branch.
+review, followed by incorporating the changes into the branch associated with
+the pull request.
 
 #### 5 Merge pull request
 
 After the review, you can merge your changes to the main branch. The preferred
 way of merging to main is to _squash and merge_. This creates a linear history
-of changes, not containing every commit message in the history of the main
-branch:
+of changes, without including every individual commit message in the history of
+the main branch:
 
 ![Merge view](images/merge.png)
 
