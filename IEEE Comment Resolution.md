@@ -71,9 +71,8 @@ xlsxOutputFile = "ieee-11073-107xx-2025-InitialBallot_comments_resolved.XLSX"
 - `labels`: one or more labels to filter against, see
 [Use of labels](#use-of-labels).
 
-> [!IMPORTANT]
-> Milestones and labels are important to reduce the amount of data that is
-> exchanged between GitHub and the comment resolution tool.
+Milestones and labels are important to reduce the amount of data that is
+exchanged between GitHub and the comment resolution tool.
 
 *Section `commentWriter`:*
 
@@ -160,15 +159,16 @@ Labels are generally free to choose with the following exceptions:
 - `accepted` expressing the disposition status _ACCEPTED_
 - `rejected` expressing the disposition status _REJECTED_
 - `revised` expressing the disposition status _REVISED_
-- `initial`: expressing a comment belonging to an initial circulation
+- `initial`: expressing a comment belonging to an initial ballot circulation
 - `recirc-<recirc_number>`: expressing a comment belonging to the
 `recirc_number`<sup>th</sup> ballot recirculation. 
 
 ### Transferring comments to GitHub
 
-Given that the config file named `app-config.toml` resides in the same directory
-as the comment resolution tool named `ieee-github-comment-resolution.jar`, the
-following command performs the writing process to GitHub:
+Assuming that the config file named `app-config.toml` resides in the same
+directory as the comment resolution tool named
+`ieee-github-comment-resolution.jar`, the following command performs the writing
+process to GitHub:
 
 ```bash
 java -jar ieee-github-comment-resolution.jar --write-comments
@@ -176,9 +176,10 @@ java -jar ieee-github-comment-resolution.jar --write-comments
 
 ### Transferring disposition information from GitHub
 
-Given that the config file named `app-config.toml` resides in the same directory
-as the comment resolution tool named `ieee-github-comment-resolution.jar`, the
-following command performs the writing process to XLSX:
+Assuming that the config file named `app-config.toml` resides in the same
+directory as the comment resolution tool named
+`ieee-github-comment-resolution.jar`, the following command performs the writing
+process to XLSX:
 
 ```bash
 java -jar ieee-github-comment-resolution.jar --read-dispositions
