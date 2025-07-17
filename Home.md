@@ -1,7 +1,7 @@
 ## Welcome to the standard-development-process wiki!
 
-This page serves as the central access point to learn about the Asciidoc-
-powered standards development process.
+This page serves as the central access point to learn about the
+Asciidoc-powered standards development process.
 
 You will learn:
 
