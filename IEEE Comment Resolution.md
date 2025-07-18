@@ -60,8 +60,8 @@ stateDiagram-v2
 <details>
 <summary>Description of states</summary>
 
-- `--write-comments`: see
-[Transferring comments to GitHub](#transferring-comments-to-github)
+- `--write-comments`: initially, comments are added to GitHub as issues, see
+[Transferring comments to GitHub](#transferring-comments-to-github).
 - `Assign issue`: assigning an open issue in GitHub initiates the resolution
 process.
 - `Work on issue`: work is done in accordance with the
