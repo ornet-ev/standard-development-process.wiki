@@ -10,7 +10,7 @@ the columns _Disposition Status_ and _Disposition Detail_. In each circulation,
 a dedicated XLSX is generated, processed and uploaded back to IEEE servers.
 
 As documents and issues are collected in OR.NET GitHub repositories, and
-officially published comments are otherwise opaque to the authoring members, a
+officially published comments are otherwise opaque to the authoring members, the
 [IEEE GitHub comment resolution tool](https://gitlab.com/sdc-suite/requirements-tooling/ieee-github-comment-resolution/-/releases)
 helps
 
@@ -20,6 +20,65 @@ helps
 This page gives instructions as to how the comment resolution tool can be used
 and which GitHub issue style to adhere to in order to read disposition
 information.
+
+The following diagram roughly depicts the comment resolution using the comment
+resolution tool and Github:
+
+```mermaid
+---
+config:
+theme: redox
+---
+stateDiagram-v2
+    GitHub: GitHub issues
+    GitHub --> Read
+    Read --> [*]
+    
+    Write: --write-comments
+    Read: --read-dispositions
+    [*] --> Write: XLSX with at least one\ncomment is available
+    Write --> GitHub
+
+    state GitHub {
+        Assign: Assign issue
+        Work: Work on issue
+        SetLabel: Assign disposition status label
+        WriteDetail: Write disposition detail
+        Close: Close issue
+        
+        [*] --> Assign: Open issues available
+        Assign --> Work
+        Work --> SetLabel
+        SetLabel --> WriteDetail: rejected, revised
+        SetLabel --> Close: accepted
+        WriteDetail --> Close
+        Close --> Assign: Open issues available
+        Close --> [*]: All issues closed
+    }
+```
+
+<details>
+<summary>Description of states</summary>
+
+- `--write-comments`: see
+[Transferring comments to GitHub](#transferring-comments-to-github)
+- `Assign issue`: assigning an open issue in GitHub initiates the resolution
+process.
+- `Work on issue`: work is done in accordance with the
+[GitHub editing process](GitHub%20Process).
+- `Assign disposition status label`: once the work is done, the assignee has to
+add a disposition status label to the issue, one of `rejected`, `revised`, or
+`accepted`, see also [Use of labels](#use-of-labels).
+- `Write disposition detail`: in case of `rejected` or `revised`, the assignee
+also has to [provide disposition detail](#writing-disposition-detail).
+- `Close issue`: once the issue is labeled and, optionally, disposition detail
+exists, the issue needs to be closed in order to be detected by the comment
+resolution tool.
+- `--read-dispositions`: when all issues of the ballot round are closed,
+disposition information can be written back to the XLSX document, see 
+[Transferring disposition information from GitHub](#transferring-comments-to-github).
+
+</details>
 
 ## The comment resolution process tool
 
@@ -163,6 +222,32 @@ Labels are generally free to choose with the following exceptions:
 - `recirc-<recirc_number>`: expressing a comment belonging to the
 `recirc_number`<sup>th</sup> ballot recirculation. 
 
+#### Writing disposition detail
+
+Disposition detail is added to a GitHub issue by adding a comment that contains
+a heading level 2 section of the following format:
+
+```markdown
+## Disposition Detail
+
+<your_text_here>
+```
+
+> [!IMPORTANT]
+> The heading title needs to be exactly _Disposition Detail_ as otherwise the
+> tool will not recognize it appropriately.
+
+The text of that paragraph is transferred as disposition detail of the XLSX
+file.
+
+> [!CAUTION]
+> The disposition detail should not contain markdown markup, since the XLSX file
+> cannot digest any such data.
+
+> [!NOTE]
+> You may add further sections to the GitHub comment, only the first heading
+> level 2 named _Disposition Detail_ will be recognized.
+
 ### Transferring comments to GitHub
 
 Assuming that the config file named `app-config.toml` resides in the same
@@ -184,3 +269,7 @@ process to XLSX:
 ```bash
 java -jar ieee-github-comment-resolution.jar --read-dispositions
 ```
+
+> [!CAUTION]
+> In order for the disposition information to be recognized by the comment
+> resolution tool, corresponding GitHub issues need to be closed.
