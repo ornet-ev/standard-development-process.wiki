@@ -237,11 +237,11 @@ a heading level 2 section of the following format:
 > The heading title needs to be exactly _Disposition Detail_ as otherwise the
 > tool will not recognize it appropriately.
 
-The text of that paragraph is transferred as disposition detail of the XLSX
-file.
+The text of that paragraph is transferred to the _Disposition Detail_ column of
+the XLSX file.
 
 > [!CAUTION]
-> The disposition detail should not contain markdown markup, since the XLSX file
+> Disposition detail should not contain Markdown markup, since the XLSX file
 > cannot digest any such data.
 
 > [!NOTE]
