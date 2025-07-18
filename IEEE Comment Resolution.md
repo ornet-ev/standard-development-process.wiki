@@ -36,7 +36,7 @@ stateDiagram-v2
     
     Write: --write-comments
     Read: --read-dispositions
-    [*] --> Write: XLSX with at least one\ncomment is available
+    [*] --> Write: XLSX with at least one comment is available
     Write --> GitHub
 
     state GitHub {
