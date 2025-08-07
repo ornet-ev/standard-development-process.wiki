@@ -282,7 +282,7 @@ author to insert figures based on PlantUML code. The recommended way of
 using PlantUML is laid out in the following excerpt.
 
 > [!CAUTION]
-> Note that tables are represented as figures in the resulting IEEE Word
+> Note that diagrams are represented as figures in the resulting IEEE Word
 > document and hence require a figure title to be rendered correctly.
 
 ```asciidoc
